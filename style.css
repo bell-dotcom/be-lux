@@ -1,0 +1,39 @@
+body {
+  background: #f8f9fa url('img/body-bg.jpg') no-repeat center/cover;
+  padding-top: 80px; /* space for fixed navbar */
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #222;
+}
+
+.brand-tile img { height:60px; object-fit:contain; margin:auto; display:block; }
+.brand-card { min-height:86px; display:flex; align-items:center; justify-content:center; border-radius:8px; }
+.chart-card { height:320px; }
+.hero .lead { font-style:italic; opacity:.95; }
+
+.btn-rounded { border-radius: 40px; }
+
+.hero {
+  background-image: url('img/slider.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 60vh;
+  display:flex;
+  align-items:center;
+  color:#fff;
+}
+
+.card-product img { height:220px; object-fit:cover; }
+.badge-count { position:absolute; top:-6px; right:-6px; }
+
+.brand-tile img { transition: transform .4s ease, filter .4s ease; }
+.brand-tile .brand-overlay { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#fff; background: rgba(0,0,0,0); transition: background .3s ease; opacity:0; }
+.brand-tile:hover img { transform: scale(1.05); filter: brightness(.6); }
+.brand-tile:hover .brand-overlay { opacity: 1; background: rgba(0,0,0,0.45); }
+
+.hero-profile { background-size:cover; min-height:40vh; display:flex; align-items:center; padding:40px; color:#fff; }
+
+.feature-card { border-radius:12px; box-shadow: 0 6px 18px rgba(0,0,0,0.08); background:#fff; padding:16px; }
+
+@media (max-width:576px) {
+  .card-product img { height:160px; }
+}
